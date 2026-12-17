@@ -1,0 +1,104 @@
+{
+ "format": "acafly-forge",
+ "version": 1,
+ "name": "Recette Rolling Reset",
+ "category": "Bass",
+ "p": {
+  "voice.poly": 1.0,
+  "voice.mono": 1.0,
+  "voice.velAmp": 0.3,
+  "A.wtpos": 0.6666666666666666,
+  "A.level": 0.8,
+  "A.rand": 0.0,
+  "A.phase": 0.0,
+  "B.on": 1.0,
+  "B.wtpos": 0.6666666666666666,
+  "B.oct": 1.0,
+  "B.level": 0.2,
+  "B.rand": 0.0,
+  "B.phase": 0.0,
+  "noise.on": 1.0,
+  "noise.level": 0.7,
+  "filt1.type": 1.0,
+  "filt1.cutoff": 158.9,
+  "filt1.res": 0.1,
+  "env1.attack": 0.0,
+  "env1.decay": 1.05,
+  "env1.sustain": 0.7,
+  "env1.release": 0.15,
+  "env2.attack": 0.0,
+  "env2.decay": 0.17,
+  "env2.sustain": 0.0,
+  "env2.release": 10.0
+ },
+ "tables": [
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  }
+ ],
+ "samples": [
+  null,
+  null,
+  null
+ ],
+ "mods": [
+  {
+   "src": {
+    "Env": 1
+   },
+   "dst": "filt1.cutoff",
+   "amt": 0.35,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  },
+  {
+   "src": "ModWheel",
+   "dst": "filt1.cutoff",
+   "amt": 0.55,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  }
+ ],
+ "fx": [
+  {
+   "id": 1,
+   "kind": "Delay",
+   "on": true,
+   "p": {
+    "mode": 0.0,
+    "sync": 11.0,
+    "timeL": 240.0,
+    "timeR": 242.0,
+    "feedback": 0.25,
+    "mix": 0.15
+   }
+  },
+  {
+   "id": 2,
+   "kind": "Reverb",
+   "on": true,
+   "p": {
+    "type": 1.0,
+    "size": 0.5,
+    "decay": 1.2,
+    "predelay": 0.0,
+    "damp": 0.5,
+    "lowcut": 300.0,
+    "width": 1.0,
+    "mod": 0.2,
+    "mix": 0.2
+   }
+  }
+ ],
+ "lfo_draw": []
+}

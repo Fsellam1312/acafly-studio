@@ -1,0 +1,78 @@
+{
+ "format": "acafly-forge",
+ "version": 1,
+ "name": "Recette Reese",
+ "category": "Bass",
+ "p": {
+  "voice.poly": 1.0,
+  "voice.mono": 1.0,
+  "voice.legato": 1.0,
+  "voice.porta": 0.04,
+  "voice.portaMode": 1.0,
+  "voice.velAmp": 0.2,
+  "A.wtpos": 0.6666666666666666,
+  "A.fine": 55.0,
+  "A.uni": 2.0,
+  "A.detune": 0.5,
+  "A.width": 0.65,
+  "A.level": 0.35,
+  "A.rand": 0.0,
+  "A.phase": 0.0,
+  "B.on": 1.0,
+  "B.wtpos": 0.6666666666666666,
+  "B.fine": -55.0,
+  "B.uni": 2.0,
+  "B.detune": 0.5,
+  "B.width": 0.65,
+  "B.level": 0.35,
+  "B.rand": 0.0,
+  "B.phase": 0.0,
+  "sub.on": 1.0,
+  "sub.oct": 0.0,
+  "sub.level": 0.35,
+  "sub.route": 3.0,
+  "noise.on": 1.0,
+  "noise.level": 0.06,
+  "filt1.type": 1.0,
+  "filt1.cutoff": 4000.0,
+  "filt1.res": 0.15,
+  "env1.attack": 0.0,
+  "env1.decay": 1.0,
+  "env1.sustain": 1.0,
+  "env1.release": 0.08,
+  "env2.attack": 0.0,
+  "env2.decay": 0.15,
+  "env2.sustain": 0.0
+ },
+ "tables": [
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  }
+ ],
+ "samples": [
+  null,
+  null,
+  null
+ ],
+ "mods": [
+  {
+   "src": {
+    "Env": 1
+   },
+   "dst": "filt1.cutoff",
+   "amt": 0.15,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  }
+ ],
+ "fx": [],
+ "lfo_draw": []
+}

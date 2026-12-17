@@ -1,0 +1,205 @@
+[
+ {
+  "lib": "fl",
+  "name": "BA - Amazing DNB Bass",
+  "raisons": [
+   "inaudible (crête -74 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "BL - Kinderjoy",
+  "raisons": [
+   "décalage DC massif"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "BR - Brass Wall",
+  "raisons": [
+   "explose à l'octave +1"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "BR - Trombone",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "DR - Hats Velocity Sensitive",
+  "raisons": [
+   "décalage DC massif"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "FX - Office Telephone",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "GTR - Disto Rush",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "INIT - Strings Multisample",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "KIT - GrittyKitCommittee",
+  "raisons": [
+   "inaudible (crête -77 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "LD - Grunging Grime",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "LD - Split",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Acoustic Tape Loop",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Camp Fire 1",
+  "raisons": [
+   "explose (crête +16 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - ChillerTranceSynth",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Electric Flow",
+  "raisons": [
+   "quasi muet (0 ms audibles)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Glowing Pluck",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Plucky Guitar",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Resonant Pluck",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PL - Zakrium",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "PN - Emotional Upright",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SEQ - Chug-A-Luggin",
+  "raisons": [
+   "décalage DC massif"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "STR - String Layer",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SY - Over The Dune",
+  "raisons": [
+   "décalage DC massif"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SY - Tetris",
+  "raisons": [
+   "inaudible (crête -240 dBFS)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SY - Whispers",
+  "raisons": [
+   "s'annule en mono"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SerumFX - Input Filter",
+  "raisons": [
+   "effet sur entrée audio (aucun son seul)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "SerumFX - Vocoder",
+  "raisons": [
+   "effet sur entrée audio (aucun son seul)"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "VOX - Choir",
+  "raisons": [
+   "explose à l'octave +1"
+  ]
+ },
+ {
+  "lib": "fl",
+  "name": "VOX - String Vocal Follower",
+  "raisons": [
+   "explose (crête +38 dBFS)"
+  ]
+ }
+]

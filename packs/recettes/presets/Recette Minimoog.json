@@ -1,0 +1,67 @@
+{
+ "format": "acafly-forge",
+ "version": 1,
+ "name": "Recette Minimoog",
+ "category": "Bass",
+ "p": {
+  "voice.poly": 1.0,
+  "voice.mono": 1.0,
+  "voice.porta": 0.03,
+  "voice.portaMode": 0.0,
+  "voice.velAmp": 0.3,
+  "A.wtpos": 0.6666666666666666,
+  "A.oct": -1.0,
+  "A.level": 0.85,
+  "A.rand": 0.0,
+  "B.on": 1.0,
+  "B.wtpos": 1.0,
+  "B.fine": 10.0,
+  "B.level": 0.55,
+  "C.on": 1.0,
+  "C.wtpos": 1.0,
+  "C.fine": -10.0,
+  "C.level": 0.55,
+  "filt1.type": 9.0,
+  "filt1.cutoff": 120.0,
+  "filt1.res": 0.25,
+  "filt1.kt": 0.5,
+  "env1.attack": 0.0,
+  "env1.decay": 1.0,
+  "env1.sustain": 1.0,
+  "env1.release": 1.0,
+  "env2.attack": 0.0,
+  "env2.decay": 0.2,
+  "env2.sustain": 0.0
+ },
+ "tables": [
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  }
+ ],
+ "samples": [
+  null,
+  null,
+  null
+ ],
+ "mods": [
+  {
+   "src": {
+    "Env": 1
+   },
+   "dst": "filt1.cutoff",
+   "amt": 0.6,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  }
+ ],
+ "fx": [],
+ "lfo_draw": []
+}

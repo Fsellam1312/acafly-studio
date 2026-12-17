@@ -1,0 +1,110 @@
+{
+ "format": "acafly-forge",
+ "version": 1,
+ "name": "Recette Acid Phuture",
+ "category": "Bass",
+ "p": {
+  "voice.poly": 1.0,
+  "voice.mono": 1.0,
+  "voice.legato": 1.0,
+  "voice.porta": 0.06,
+  "voice.portaMode": 1.0,
+  "voice.velAmp": 0.3,
+  "A.wtpos": 1.0,
+  "A.level": 1.0,
+  "A.rand": 0.0,
+  "filt1.type": 11.0,
+  "filt1.cutoff": 317.0,
+  "filt1.res": 0.95,
+  "filt1.kt": 0.2,
+  "env1.attack": 0.0,
+  "env1.decay": 1.0,
+  "env1.sustain": 1.0,
+  "env1.release": 0.02,
+  "env2.attack": 0.0,
+  "env2.decay": 0.45,
+  "env2.sustain": 0.0
+ },
+ "tables": [
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  },
+  {
+   "Builtin": "Basic Shapes"
+  }
+ ],
+ "samples": [
+  null,
+  null,
+  null
+ ],
+ "mods": [
+  {
+   "src": {
+    "Env": 1
+   },
+   "dst": "filt1.cutoff",
+   "amt": 0.15,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  },
+  {
+   "src": "ModWheel",
+   "dst": "filt1.cutoff",
+   "amt": 0.2,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  },
+  {
+   "src": "Vel",
+   "dst": "filt1.cutoff",
+   "amt": 0.08,
+   "bipolar": false,
+   "aux": null,
+   "curve": 0.0,
+   "bypass": false
+  }
+ ],
+ "fx": [
+  {
+   "id": 1,
+   "kind": "Distortion",
+   "on": true,
+   "p": {
+    "mode": 1.0,
+    "drive": 0.39,
+    "bias": 0.0,
+    "fmode": 0.0,
+    "ftype": 0.0,
+    "ffreq": 2000.0,
+    "fq": 0.2,
+    "mix": 1.0,
+    "out": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "kind": "Reverb",
+   "on": true,
+   "p": {
+    "type": 1.0,
+    "size": 0.5,
+    "decay": 1.2,
+    "predelay": 0.0,
+    "damp": 0.5,
+    "lowcut": 300.0,
+    "width": 1.0,
+    "mod": 0.2,
+    "mix": 0.1
+   }
+  }
+ ],
+ "lfo_draw": []
+}

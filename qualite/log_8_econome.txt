@@ -1,0 +1,492 @@
+    Finished `release` profile [optimized] target(s) in 0.45s
+     Running unittests src\main.rs (target\release\deps\acafly_studio-3aa17acb016588e1.exe)
+
+running 1 test
+
+=== Scie wavetable (note : aliasing <20k dB | harmoniques présentes | couverture dB) ===
+    C0 ( 24)     -91.8  100.0 %    0.00
+   C#0 ( 25)     -89.2  100.0 %    0.00
+    D0 ( 26)     -89.7  100.0 %    0.00
+   D#0 ( 27)     -89.4  100.0 %    0.00
+    E0 ( 28)     -88.8  100.0 %    0.00
+    F0 ( 29)     -92.1  100.0 %    0.00
+   F#0 ( 30)     -89.2  100.0 %    0.00
+    G0 ( 31)     -90.7  100.0 %    0.00
+   G#0 ( 32)     -91.7  100.0 %    0.00
+    A0 ( 33)     -89.4  100.0 %    0.00
+   A#0 ( 34)     -92.6  100.0 %    0.00
+    B0 ( 35)     -89.4  100.0 %    0.00
+    C1 ( 36)     -89.7  100.0 %    0.00
+   C#1 ( 37)    -103.9  100.0 %    0.00
+    D1 ( 38)     -89.5  100.0 %    0.00
+   D#1 ( 39)     -88.6  100.0 %    0.00
+    E1 ( 40)     -94.4  100.0 %    0.00
+    F1 ( 41)     -89.5  100.0 %    0.00
+   F#1 ( 42)     -90.7  100.0 %    0.00
+    G1 ( 43)     -88.7  100.0 %    0.00
+   G#1 ( 44)     -89.5  100.0 %   -0.00
+    A1 ( 45)     -90.8  100.0 %    0.00
+   A#1 ( 46)     -90.4  100.0 %    0.00
+    B1 ( 47)     -90.1  100.0 %    0.00
+    C2 ( 48)     -89.7  100.0 %    0.00
+   C#2 ( 49)    -101.1  100.0 %    0.00
+    D2 ( 50)     -89.7  100.0 %   -0.00
+   D#2 ( 51)     -88.5  100.0 %    0.00
+    E2 ( 52)     -91.5  100.0 %    0.00
+    F2 ( 53)     -87.8  100.0 %    0.00
+   F#2 ( 54)     -88.7  100.0 %    0.00
+    G2 ( 55)     -88.1  100.0 %    0.00
+   G#2 ( 56)     -89.4  100.0 %   -0.00
+    A2 ( 57)     -89.1  100.0 %    0.00
+   A#2 ( 58)     -89.0  100.0 %    0.00
+    B2 ( 59)     -88.9  100.0 %    0.00
+    C3 ( 60)     -89.5  100.0 %    0.00
+   C#3 ( 61)     -98.2  100.0 %    0.00
+    D3 ( 62)     -86.0  100.0 %   -0.00
+   D#3 ( 63)     -81.4  100.0 %   -0.00
+    E3 ( 64)     -82.8  100.0 %   -0.00
+    F3 ( 65)     -82.5  100.0 %   -0.00
+   F#3 ( 66)     -82.3  100.0 %   -0.00
+    G3 ( 67)     -81.6  100.0 %   -0.00
+   G#3 ( 68)     -86.6  100.0 %   -0.00
+    A3 ( 69)     -86.6  100.0 %   -0.00
+   A#3 ( 70)     -86.7  100.0 %   -0.00
+    B3 ( 71)     -87.0  100.0 %   -0.00
+    C4 ( 72)     -86.4  100.0 %   -0.00
+   C#4 ( 73)     -86.9  100.0 %   -0.00
+    D4 ( 74)     -87.8  100.0 %   -0.00
+   D#4 ( 75)     -90.4  100.0 %   -0.00
+    E4 ( 76)     -87.8  100.0 %   -0.00
+    F4 ( 77)     -87.4  100.0 %   -0.00
+   F#4 ( 78)     -87.0  100.0 %   -0.00
+    G4 ( 79)     -87.5  100.0 %   -0.00
+   G#4 ( 80)     -88.4  100.0 %   -0.01
+    A4 ( 81)     -88.6  100.0 %   -0.00
+   A#4 ( 82)     -92.0  100.0 %   -0.00
+    B4 ( 83)     -91.7  100.0 %   -0.00
+    C5 ( 84)     -88.5  100.0 %   -0.00
+   C#5 ( 85)     -92.0  100.0 %   -0.00
+    D5 ( 86)     -89.3  100.0 %   -0.00
+   D#5 ( 87)     -94.8  100.0 %   -0.00
+    E5 ( 88)     -88.7  100.0 %   -0.00
+    F5 ( 89)     -98.5  100.0 %   -0.00
+   F#5 ( 90)     -91.4  100.0 %   -0.00
+    G5 ( 91)     -88.8  100.0 %   -0.00
+   G#5 ( 92)     -89.6  100.0 %   -0.00
+    A5 ( 93)     -89.9  100.0 %   -0.00
+   A#5 ( 94)     -91.1  100.0 %   -0.00
+    B5 ( 95)     -91.1  100.0 %   -0.00
+    C6 ( 96)     -90.5  100.0 %   -0.00
+   C#6 ( 97)     -91.8  100.0 %   -0.00
+    D6 ( 98)     -89.1  100.0 %   -0.00
+   D#6 ( 99)     -93.4  100.0 %   -0.00
+    E6 (100)    -109.2  100.0 %   -0.00
+    F6 (101)     -98.8  100.0 %   -0.00
+   F#6 (102)     -89.7  100.0 %   -0.00
+    G6 (103)    -104.6  100.0 %   -0.00
+   G#6 (104)     -89.2  100.0 %   -0.00
+    A6 (105)     -89.0  100.0 %   -0.00
+   A#6 (106)     -89.2  100.0 %   -0.00
+    B6 (107)     -89.3  100.0 %   -0.00
+    C7 (108)     -89.0  100.0 %   -0.00
+  -> pire aliasing -81.4 dB ; harmoniques présentes de 100 % à 100 %
+
+=== Autres cas (aliasing <20k dB | pleine bande dB | couverture dB | crête dB | justesse ct 1re/2e moitié) ===
+  dist_asym.f01013                -81.9     -51.5       -     -7.0   +0.00 /  +0.00
+  dist_asym.f04865                -61.2     -23.2       -     -6.4   -0.00 /  -0.00
+  dist_asym_d40.f01013           -100.3     -63.5       -     -4.4   +0.00 /  +0.00
+  dist_asym_d40.f04865            -80.8     -36.5       -     -4.4   -0.00 /  -0.00
+  dist_bitcrush.f01013            -28.9     -28.3       -     -5.8   +0.00 /  +0.00
+  dist_bitcrush.f04865            -22.0     -21.8       -     -5.7   -0.00 /  -0.00
+  dist_bitcrush_d40.f01013        -68.5     -68.0       -     -6.0   +0.00 /  +0.00
+  dist_bitcrush_d40.f04865        -68.4     -67.9       -     -6.1   -0.00 /  -0.00
+  dist_diode1.f01013              -77.7     -46.4       -    -10.1   +0.00 /  +0.00
+  dist_diode1.f04865              -57.7     -22.9       -     -9.9   -0.00 /  -0.00
+  dist_diode1_d40.f01013          -96.7     -59.4       -     -7.5   +0.00 /  +0.00
+  dist_diode1_d40.f04865          -76.9     -34.0       -     -7.6   -0.00 /  -0.00
+  dist_diode2.f01013              -72.2     -50.2       -     -9.3   +0.00 /  +0.00
+  dist_diode2.f04865              -56.6     -23.2       -     -8.5   -0.00 /  -0.00
+  dist_diode2_d40.f01013          -92.6     -54.2       -     -6.8   +0.00 /  +0.00
+  dist_diode2_d40.f04865          -72.3     -29.3       -     -6.7   -0.00 /  -0.00
+  dist_downsample.f01013           18.0      18.0       -     -6.0   -0.00 /  -0.00
+  dist_downsample.f04865           31.0      31.0       -     -6.0   -0.00 /  +0.00
+  dist_downsample_d40.f01013      -24.1     -23.8       -     -6.0   +0.00 /  +0.00
+  dist_downsample_d40.f04865      -12.3      -9.9       -     -6.0   -0.00 /  -0.00
+  dist_fold.f01013                -54.3     -26.0       -     -8.4   +0.00 /  +0.00
+  dist_fold.f04865                -27.8     -10.8       -    -15.0   -0.00 /  -0.00
+  dist_fold_d40.f01013            -85.8     -64.8       -     -4.7   +0.00 /  +0.00
+  dist_fold_d40.f04865            -65.6     -17.1       -     -7.1   -0.00 /  -0.00
+  dist_foldsin.f01013             -91.0     -25.6       -     -7.0   +0.00 /  +0.00
+  dist_foldsin.f04865             -27.1     -10.8       -    -13.2   -0.00 /  -0.00
+  dist_foldsin_d40.f01013         -96.4     -96.4       -     -4.1   +0.00 /  +0.00
+  dist_foldsin_d40.f04865         -93.8     -18.0       -     -4.4   -0.00 /  -0.00
+  dist_hardclip.f01013            -77.6     -47.5       -     -6.7   +0.00 /  +0.00
+  dist_hardclip.f04865            -54.0     -22.8       -     -6.8   -0.00 /  -0.00
+  dist_hardclip_d40.f01013        -96.3     -75.8       -     -4.0   +0.00 /  +0.00
+  dist_hardclip_d40.f04865        -76.9     -28.7       -     -3.4   -0.00 /  -0.00
+  dist_overdrive.f01013           -90.3     -50.9       -     -7.9   +0.00 /  +0.00
+  dist_overdrive.f04865           -58.6     -23.4       -     -7.0   -0.00 /  -0.00
+  dist_overdrive_d40.f01013      -104.6     -97.5       -     -5.6   +0.00 /  +0.00
+  dist_overdrive_d40.f04865       -88.6     -31.2       -     -5.7   -0.00 /  -0.00
+  dist_rectify.f01013             -91.6     -54.2       -     25.3  -43.07 / -87.32
+  dist_rectify.f04865             -71.9     -70.6       -     23.9  -49.01 / +47.36
+  dist_rectify_d40.f01013         -91.6     -54.2       -      7.4  -69.69 / -74.39
+  dist_rectify_d40.f04865         -71.9     -70.6       -      6.0  -49.06 / +90.95
+  dist_softclip.f01013            -83.6     -53.0       -     -8.2   +0.00 /  +0.00
+  dist_softclip.f04865            -61.0     -24.1       -     -7.3   -0.00 /  -0.00
+  dist_softclip_d40.f01013       -104.7     -76.3       -     -6.9   +0.00 /  +0.00
+  dist_softclip_d40.f04865        -85.9     -32.0       -     -7.1   -0.00 /  -0.00
+  dist_tube.f01013                -98.1     -49.0       -     -6.7   +0.00 /  +0.00
+  dist_tube.f04865                -56.2     -22.9       -     -6.5   -0.00 /  -0.00
+  dist_tube_d40.f01013           -104.7    -104.7       -     -4.1   +0.00 /  +0.00
+  dist_tube_d40.f04865            -88.6     -32.5       -     -3.9   -0.00 /  -0.00
+  dist_zerosq.f01013              -71.0     -48.0       -     -6.8   +0.00 /  +0.00
+  dist_zerosq.f04865              -55.5     -22.8       -     -6.8   -0.00 /  -0.00
+  dist_zerosq_d40.f01013          -90.6     -65.4       -     -3.9   +0.00 /  +0.00
+  dist_zerosq_d40.f04865          -70.9     -34.7       -     -3.6   -0.00 /  -0.00
+  filtre_diode.n072               -89.6     -89.6       -     -4.6   -0.01 /  -0.01
+  filtre_diode.n084               -88.5     -88.5       -     -4.6   +0.01 /  +0.01
+  filtre_diode.n096               -91.6     -91.6       -     -4.6   -0.00 /  -0.00
+  filtre_diode_reso.n072          -89.6     -89.6       -    -10.3   -0.01 /  -0.01
+  filtre_diode_reso.n084          -88.5     -88.5       -    -10.3   +0.01 /  +0.01
+  filtre_diode_reso.n096          -91.6     -91.6       -    -10.3   -0.00 /  -0.00
+  filtre_diode_reso_sans2x.n072    -89.6     -89.6       -    -10.3   -0.01 /  -0.01
+  filtre_diode_reso_sans2x.n084    -88.5     -88.5       -    -10.3   +0.01 /  +0.01
+  filtre_diode_reso_sans2x.n096    -74.2     -74.2       -    -10.3   -0.00 /  -0.00
+  filtre_diode_sans2x.n072        -89.6     -89.6       -     -4.6   -0.01 /  -0.01
+  filtre_diode_sans2x.n084        -88.5     -88.5       -     -4.6   +0.01 /  +0.01
+  filtre_diode_sans2x.n096        -91.0     -91.0       -     -4.5   -0.00 /  -0.00
+  filtre_diode_scie.n072          -67.6     -67.6       -     -4.4   -0.01 /  -0.01
+  filtre_diode_scie.n084          -60.1     -60.1       -     -4.4   +0.01 /  +0.01
+  filtre_diode_scie.n096          -53.3     -53.3       -     -4.4   -0.00 /  -0.00
+  filtre_diode_scie_sans2x.n072    -37.0     -37.0       -     -4.4   -0.01 /  -0.01
+  filtre_diode_scie_sans2x.n084    -31.2     -31.2       -     -4.4   +0.01 /  +0.01
+  filtre_diode_scie_sans2x.n096    -26.9     -26.9       -     -4.5   -0.00 /  -0.00
+  filtre_drive.n072               -88.7     -88.7       -     -7.9   -0.01 /  -0.01
+  filtre_drive.n084               -84.1     -73.5       -     -7.8   +0.01 /  +0.01
+  filtre_drive.n096               -76.2     -76.2       -     -6.8   -0.00 /  -0.00
+  filtre_drive40.n084             -88.7     -88.7       -     -4.3   +0.01 /  +0.01
+  filtre_drive40.n096             -91.4     -91.4       -     -4.2   -0.00 /  -0.00
+  filtre_drive40_sans2x.n084      -88.7     -88.7       -     -4.3   +0.01 /  +0.01
+  filtre_drive40_sans2x.n096      -68.0     -65.8       -     -4.2   -0.00 /  -0.00
+  filtre_drive_sans2x.n072        -79.9     -79.8       -     -7.9   -0.01 /  -0.01
+  filtre_drive_sans2x.n084        -66.3     -66.2       -     -7.8   +0.01 /  +0.01
+  filtre_drive_sans2x.n096        -37.2     -36.6       -     -6.9   -0.00 /  -0.00
+  filtre_ladder.n072              -89.6     -89.6       -     -4.8   -0.01 /  -0.01
+  filtre_ladder.n084              -88.5     -88.5       -     -4.8   +0.01 /  +0.01
+  filtre_ladder.n096              -91.6     -91.6       -     -4.8   -0.00 /  -0.00
+  filtre_ladder_reso.n072         -89.6     -89.6       -    -10.4   -0.01 /  -0.01
+  filtre_ladder_reso.n084         -88.5     -88.5       -    -10.4   +0.01 /  +0.01
+  filtre_ladder_reso.n096         -91.6     -91.6       -    -10.4   -0.00 /  -0.00
+  filtre_ladder_reso_sans2x.n072    -89.6     -89.6       -    -10.4   -0.01 /  -0.01
+  filtre_ladder_reso_sans2x.n084    -88.5     -88.5       -    -10.4   +0.01 /  +0.01
+  filtre_ladder_reso_sans2x.n096    -87.3     -87.3       -    -10.4   -0.00 /  -0.00
+  filtre_ladder_sans2x.n072       -89.6     -89.6       -     -4.8   -0.01 /  -0.01
+  filtre_ladder_sans2x.n084       -88.5     -88.5       -     -4.8   +0.01 /  +0.01
+  filtre_ladder_sans2x.n096       -91.6     -91.6       -     -4.8   -0.00 /  -0.00
+  filtre_ladder_scie.n072         -76.4     -76.4       -     -5.8   -0.01 /  -0.01
+  filtre_ladder_scie.n084         -69.3     -69.3       -     -5.8   +0.01 /  +0.01
+  filtre_ladder_scie.n096         -62.3     -62.3       -     -5.8   -0.00 /  -0.00
+  filtre_ladder_scie_sans2x.n072    -40.5     -40.5       -     -5.8   -0.01 /  -0.01
+  filtre_ladder_scie_sans2x.n084    -34.7     -34.7       -     -5.8   +0.01 /  +0.01
+  filtre_ladder_scie_sans2x.n096    -29.5     -29.5       -     -5.7   -0.00 /  -0.00
+  kit.m12                        -143.5    -142.8   -0.03     -1.9   -0.00 /  -0.00
+  kit.p00                        -143.0    -142.2   -0.00     -1.9   +0.00 /  +0.00
+  kit.p07                         -89.2     -43.7    0.00     -1.8   -0.03 /  -0.03
+  kit.p24                        -142.1    -141.4    0.00     -1.9   -0.00 /  -0.00
+  kit_export.m12                 -143.5    -142.8   -0.03     -1.9   +0.00 /  +0.00
+  kit_export.p00                 -143.0    -142.2   -0.00     -1.9   +0.00 /  +0.00
+  kit_export.p07                  -89.2     -45.4   -0.00     -1.7   -0.03 /  -0.03
+  kit_export.p24                 -142.1    -141.4    0.00     -1.9   -0.00 /  -0.00
+  paliers_coupure.n060            -89.5     -89.5       -     -2.9   +3.80 /  -1.98
+  paliers_niveau.n060             -82.7     -82.7       -     -0.2   +0.12 /  +0.13
+  paliers_pan.n060                -87.5     -87.5       -      0.2  +52.99 / +49.81
+  paliers_pitch.n060              -89.0     -89.0       -     -2.7  +71.04 / +80.62
+  paliers_wtpos.n060              -72.9     -67.2       -     -1.3   +0.17 /  +0.17
+  rack_dist_scie.n072             -78.6     -45.8       -     -3.0   -0.01 /  -0.01
+  rack_dist_scie.n084             -78.2     -41.2       -     -3.0   +0.01 /  +0.01
+  rack_dist_scie.n096             -69.9     -45.2       -     -3.0   -0.00 /  -0.00
+  rack_dist_scie_sans2x.n072      -78.6     -45.8       -     -3.0   -0.01 /  -0.01
+  rack_dist_scie_sans2x.n084      -78.2     -41.2       -     -3.0   +0.01 /  +0.01
+  rack_dist_scie_sans2x.n096      -69.9     -45.2       -     -3.0   -0.00 /  -0.00
+  sample.m12                      -89.2     -89.0   -0.03     -4.4   +0.08 /  +0.08
+  sample.p00                      -95.2     -95.2    0.00     -4.4   -0.01 /  -0.01
+  sample.p07                      -92.8     -44.4    0.00     -4.4   -0.01 /  -0.01
+  sample.p12                      -92.2     -47.3    0.00     -4.4   +0.00 /  +0.00
+  sample.p19                      -90.4     -40.4    0.00     -4.5   +0.01 /  +0.01
+  sample.p24                      -89.4     -44.4    0.00     -4.6   +0.00 /  +0.00
+  sample.p36                      -87.1     -44.6   -0.00     -4.8   +0.00 /  +0.00
+  sample441.p00                   -91.2     -68.8    0.00     -4.6   +0.02 /  +0.02
+  sample441.p12                   -89.8     -42.9    0.00     -4.6   +0.02 /  +0.02
+  sample441.p24                   -89.2     -38.8    0.00     -4.7   +0.01 /  +0.01
+  sample441_export.p00            -91.2     -68.8    0.00     -4.6   +0.02 /  +0.02
+  sample441_export.p12            -89.8     -42.9    0.00     -4.6   +0.02 /  +0.02
+  sample441_export.p24            -89.2     -38.8    0.00     -4.7   +0.01 /  +0.01
+  sample_export.m12               -89.2     -89.0   -0.03     -4.4   +0.08 /  +0.08
+  sample_export.p00               -95.2     -95.2    0.00     -4.4   -0.01 /  -0.01
+  sample_export.p07               -92.8     -44.4    0.00     -4.4   -0.01 /  -0.01
+  sample_export.p12               -92.2     -47.3    0.00     -4.4   +0.00 /  +0.00
+  sample_export.p19               -90.4     -40.4    0.00     -4.5   +0.01 /  +0.01
+  sample_export.p24               -89.4     -44.4    0.00     -4.6   +0.00 /  +0.00
+  sample_export.p36               -87.1     -44.6   -0.00     -4.8   +0.00 /  +0.00
+  sampler.m12                     -89.2     -89.0   -0.03     -1.7   +0.08 /  +0.08
+  sampler.p00                     -95.2     -95.2    0.00     -1.7   -0.01 /  -0.01
+  sampler.p07                     -92.8     -44.4    0.00     -1.8   -0.01 /  -0.01
+  sampler.p24                     -89.4     -44.4    0.00     -1.9   +0.00 /  +0.00
+  sampler.p36                     -87.1     -44.6   -0.00     -2.1   +0.00 /  +0.00
+  sampler_export.m12              -89.2     -89.2   -0.03     -1.7   +0.08 /  +0.08
+  sampler_export.p00              -97.6     -97.6   -0.00     -1.7   -0.01 /  -0.01
+  sampler_export.p07              -92.9     -46.4   -0.00     -1.7   -0.01 /  -0.01
+  sampler_export.p24              -92.1     -49.0    0.00     -1.9   +0.00 /  +0.00
+  sampler_export.p36              -89.9     -54.5    0.00     -2.1   +0.00 /  +0.00
+  scie_c_voix_x2.n036             -89.7     -89.7    0.00     -1.2   -0.10 /  -0.10
+  scie_c_voix_x2.n048             -89.7     -89.7    0.00     -1.3   -0.06 /  -0.06
+  scie_c_voix_x2.n072             -89.1     -89.0   -0.00     -1.4   -0.01 /  -0.01
+  scie_c_voix_x2.n096             -90.6     -90.6   -0.00     -1.9   -0.00 /  -0.00
+  scie_c_voix_x2.n108             -89.0     -89.0   -0.00     -2.6   +0.00 /  +0.00
+  warp_flip.n060                  -68.3     -53.5       -     -0.0   +0.03 /  +0.03
+  warp_flip.n084                  -61.5     -42.4       -     -0.5   +0.01 /  +0.01
+  warp_flip.n096                  -54.6     -51.2       -     -0.6   -0.00 /  -0.00
+  warp_flip_sans2x.n060           -47.3     -42.3       -     -0.0   +0.03 /  +0.03
+  warp_flip_sans2x.n084           -39.6     -34.1       -     -0.4   +0.01 /  +0.01
+  warp_flip_sans2x.n096           -35.7     -30.6       -     -0.8   -0.00 /  -0.00
+  warp_fm_b.n060                  -92.1     -92.1       -     -2.6   +0.03 /  +0.03
+  warp_fm_b.n084                  -90.1     -90.1       -     -2.6   +0.01 /  +0.01
+  warp_fm_b.n096                  -90.2     -82.3       -     -2.6   -0.00 /  -0.00
+  warp_fm_b_quinte.n060           -89.2     -89.2       -     -2.5   -0.06 /  -0.06
+  warp_fm_b_quinte.n084           -92.0     -92.0       -     -2.6   -0.02 /  -0.02
+  warp_fm_b_quinte.n096           -91.0     -23.9       -     -1.8   +0.01 /  +0.01
+  warp_fm_b_quinte_sans2x.n060    -89.2     -89.2       -     -2.5   -0.06 /  -0.06
+  warp_fm_b_quinte_sans2x.n084    -92.0     -91.1       -     -2.6   -0.02 /  -0.02
+  warp_fm_b_quinte_sans2x.n096    -29.2     -14.8       -     -2.7   +0.01 /  +0.01
+  warp_fm_b_sans2x.n060           -92.1     -92.1       -     -2.6   +0.03 /  +0.03
+  warp_fm_b_sans2x.n084           -90.0     -90.0       -     -2.6   +0.01 /  +0.01
+  warp_fm_b_sans2x.n096           -72.9     -49.9       -     -2.7   -0.00 /  -0.00
+  warp_fm_mutuelle.n060           -84.7     -63.8       -      0.5   +0.03 /  +0.03
+  warp_fm_mutuelle.n084           -62.2     -48.4       -      0.7   +0.01 /  +0.01
+  warp_fm_mutuelle.n096           -48.4     -46.7       -      0.8   -0.00 /  -0.00
+  warp_fm_mutuelle_sans2x.n060    -61.6     -56.3       -      0.4   +0.03 /  +0.03
+  warp_fm_mutuelle_sans2x.n084    -40.7     -37.4       -      0.7   +0.01 /  +0.01
+  warp_fm_mutuelle_sans2x.n096    -29.1     -27.4       -      1.0   -0.00 /  -0.00
+  warp_pd.n060                    -49.7     -45.5       -      0.4   +0.03 /  +0.03
+  warp_pd.n084                    -43.9     -36.5       -     -0.6   +0.01 /  +0.01
+  warp_pd.n096                    -42.9     -41.8       -     -2.1   -0.00 /  -0.00
+  warp_pd_sans2x.n060             -32.2     -27.8       -      0.9   +0.03 /  +0.03
+  warp_pd_sans2x.n084             -26.0     -21.8       -      0.1   +0.01 /  +0.01
+  warp_pd_sans2x.n096             -26.2     -22.2       -     -1.5   -0.00 /  -0.00
+  warp_pwm.n060                   -89.4     -86.2       -     -1.6   +0.03 /  +0.03
+  warp_pwm.n084                   -61.4     -60.0       -     -2.7   +0.01 /  +0.01
+  warp_pwm.n096                   -85.3     -81.5       -     -4.5   -0.00 /  -0.00
+  warp_pwm_cos.n060               -65.2     -48.8       -     -2.1   +0.03 /  +0.03
+  warp_pwm_cos.n084               -58.6     -45.9       -     -2.5   +0.01 /  +0.01
+  warp_pwm_cos.n096               -56.8     -51.8       -     -3.0   -0.00 /  -0.00
+  warp_pwm_cos_sans2x.n060        -44.3     -38.8       -     -2.7   +0.03 /  +0.03
+  warp_pwm_cos_sans2x.n084        -37.0     -32.7       -     -2.7   +0.01 /  +0.01
+  warp_pwm_cos_sans2x.n096        -35.8     -29.3       -     -2.7   -0.00 /  -0.00
+  warp_pwm_sans2x.n060            -80.4     -74.1       -     -1.6   +0.03 /  +0.03
+  warp_pwm_sans2x.n084            -47.2     -45.6       -     -2.7   +0.01 /  +0.01
+  warp_pwm_sans2x.n096            -55.1     -47.5       -     -4.5   -0.00 /  -0.00
+  warp_sync.n060                  -81.1     -66.8       -     -1.8   +0.03 /  +0.03
+  warp_sync.n084                  -63.0     -58.3       -     -4.3   +0.01 /  +0.01
+  warp_sync.n096                  -59.3     -56.7       -     -6.3   -0.00 /  -0.00
+  warp_sync_sans2x.n060           -59.6     -54.6       -     -1.8   +0.03 /  +0.03
+  warp_sync_sans2x.n084           -47.2     -44.3       -     -4.3   +0.01 /  +0.01
+  warp_sync_sans2x.n096           -39.6     -35.1       -     -6.6   -0.00 /  -0.00
+
+Mesure écrite : qualite/mesure_8_econome.json (1716 valeurs)
+
+=== Écarts par rapport à qualite/reference_7bis.json (|delta| > 0,05) ===
+  dist_asym.f01013.alias20k_db                    -97.915 ->    -81.920  (+15.996)
+  dist_asym.f01013.aliasfull_db                   -51.292 ->    -51.470  (-0.178)
+  dist_asym.f04865.alias20k_db                    -77.873 ->    -61.213  (+16.659)
+  dist_asym.f04865.aliasfull_db                   -23.002 ->    -23.162  (-0.160)
+  dist_asym_d40.f01013.alias20k_db               -104.967 ->   -100.278  (+4.689)
+  dist_asym_d40.f01013.aliasfull_db               -63.365 ->    -63.537  (-0.172)
+  dist_asym_d40.f04865.alias20k_db                -88.320 ->    -80.826  (+7.494)
+  dist_asym_d40.f04865.aliasfull_db               -36.359 ->    -36.549  (-0.190)
+  dist_diode1.f01013.alias20k_db                  -94.797 ->    -77.685  (+17.112)
+  dist_diode1.f01013.aliasfull_db                 -46.247 ->    -46.419  (-0.171)
+  dist_diode1.f04865.alias20k_db                  -74.429 ->    -57.717  (+16.712)
+  dist_diode1.f04865.aliasfull_db                 -22.786 ->    -22.944  (-0.158)
+  dist_diode1_d40.f01013.alias20k_db             -104.121 ->    -96.653  (+7.468)
+  dist_diode1_d40.f01013.aliasfull_db             -59.200 ->    -59.372  (-0.172)
+  dist_diode1_d40.f04865.alias20k_db              -87.953 ->    -76.864  (+11.090)
+  dist_diode1_d40.f04865.aliasfull_db             -33.777 ->    -33.957  (-0.180)
+  dist_diode2.f01013.alias20k_db                  -91.329 ->    -72.185  (+19.144)
+  dist_diode2.f01013.aliasfull_db                 -50.073 ->    -50.215  (-0.142)
+  dist_diode2.f04865.alias20k_db                  -68.832 ->    -56.591  (+12.242)
+  dist_diode2.f04865.aliasfull_db                 -23.000 ->    -23.158  (-0.158)
+  dist_diode2_d40.f01013.alias20k_db             -102.519 ->    -92.561  (+9.958)
+  dist_diode2_d40.f01013.aliasfull_db             -54.047 ->    -54.219  (-0.172)
+  dist_diode2_d40.f04865.alias20k_db              -86.956 ->    -72.321  (+14.635)
+  dist_diode2_d40.f04865.aliasfull_db             -29.082 ->    -29.259  (-0.177)
+  dist_fold.f01013.alias20k_db                    -70.280 ->    -54.261  (+16.019)
+  dist_fold.f01013.aliasfull_db                   -25.856 ->    -25.996  (-0.141)
+  dist_fold.f04865.alias20k_db                    -52.262 ->    -27.846  (+24.416)
+  dist_fold.f04865.aliasfull_db                   -11.520 ->    -10.786  (+0.734)
+  dist_fold.f04865.crete_db                       -15.429 ->    -14.992  (+0.437)
+  dist_fold_d40.f01013.alias20k_db                -95.614 ->    -85.761  (+9.853)
+  dist_fold_d40.f01013.aliasfull_db               -64.713 ->    -64.836  (-0.123)
+  dist_fold_d40.f04865.alias20k_db                -79.914 ->    -65.597  (+14.317)
+  dist_fold_d40.f04865.aliasfull_db               -17.011 ->    -17.132  (-0.121)
+  dist_fold_d40.f04865.crete_db                    -7.035 ->     -7.115  (-0.080)
+  dist_foldsin.f01013.alias20k_db                 -90.855 ->    -90.955  (-0.100)
+  dist_foldsin.f01013.aliasfull_db                -25.490 ->    -25.635  (-0.145)
+  dist_foldsin.f04865.alias20k_db                 -81.110 ->    -27.063  (+54.047)
+  dist_foldsin.f04865.aliasfull_db                -11.477 ->    -10.784  (+0.692)
+  dist_foldsin.f04865.crete_db                    -13.382 ->    -13.192  (+0.190)
+  dist_foldsin_d40.f04865.aliasfull_db            -17.843 ->    -17.992  (-0.149)
+  dist_foldsin_d40.f04865.crete_db                 -4.333 ->     -4.409  (-0.075)
+  dist_hardclip.f01013.alias20k_db                -93.967 ->    -77.601  (+16.366)
+  dist_hardclip.f01013.aliasfull_db               -47.328 ->    -47.504  (-0.176)
+  dist_hardclip.f04865.alias20k_db                -72.244 ->    -54.010  (+18.234)
+  dist_hardclip.f04865.aliasfull_db               -22.616 ->    -22.769  (-0.152)
+  dist_hardclip_d40.f01013.alias20k_db           -103.576 ->    -96.285  (+7.290)
+  dist_hardclip_d40.f01013.aliasfull_db           -75.650 ->    -75.777  (-0.127)
+  dist_hardclip_d40.f04865.alias20k_db            -86.906 ->    -76.883  (+10.023)
+  dist_hardclip_d40.f04865.aliasfull_db           -28.521 ->    -28.707  (-0.186)
+  dist_overdrive.f01013.alias20k_db              -100.319 ->    -90.294  (+10.026)
+  dist_overdrive.f01013.aliasfull_db              -50.688 ->    -50.873  (-0.185)
+  dist_overdrive.f04865.alias20k_db               -74.308 ->    -58.610  (+15.698)
+  dist_overdrive.f04865.aliasfull_db              -23.282 ->    -23.441  (-0.159)
+  dist_overdrive_d40.f01013.aliasfull_db          -97.300 ->    -97.455  (-0.155)
+  dist_overdrive_d40.f04865.aliasfull_db          -31.038 ->    -31.216  (-0.178)
+  dist_rectify.f01013.alias20k_db                 -99.107 ->    -91.568  (+7.540)
+  dist_rectify.f01013.aliasfull_db                -54.009 ->    -54.180  (-0.171)
+  dist_rectify.f01013.justesse1_ct                -71.998 ->    -43.071  (+28.928)
+  dist_rectify.f01013.justesse2_ct                -71.314 ->    -87.324  (-16.010)
+  dist_rectify.f04865.alias20k_db                 -88.262 ->    -71.949  (+16.313)
+  dist_rectify.f04865.aliasfull_db                -87.237 ->    -70.632  (+16.605)
+  dist_rectify.f04865.crete_db                     23.993 ->     23.942  (-0.051)
+  dist_rectify.f04865.justesse1_ct                -45.281 ->    -49.011  (-3.731)
+  dist_rectify.f04865.justesse2_ct                 93.037 ->     47.356  (-45.681)
+  dist_rectify_d40.f01013.alias20k_db             -99.131 ->    -91.570  (+7.560)
+  dist_rectify_d40.f01013.aliasfull_db            -54.009 ->    -54.180  (-0.171)
+  dist_rectify_d40.f01013.justesse1_ct            -73.888 ->    -69.688  (+4.199)
+  dist_rectify_d40.f01013.justesse2_ct             56.309 ->    -74.388  (-130.697)
+  dist_rectify_d40.f04865.alias20k_db             -88.263 ->    -71.949  (+16.314)
+  dist_rectify_d40.f04865.aliasfull_db            -87.239 ->    -70.632  (+16.607)
+  dist_rectify_d40.f04865.crete_db                  6.038 ->      5.985  (-0.052)
+  dist_rectify_d40.f04865.justesse1_ct            -39.963 ->    -49.062  (-9.099)
+  dist_rectify_d40.f04865.justesse2_ct             91.025 ->     90.955  (-0.070)
+  dist_softclip.f01013.alias20k_db               -100.046 ->    -83.603  (+16.443)
+  dist_softclip.f01013.aliasfull_db               -52.847 ->    -53.027  (-0.180)
+  dist_softclip.f04865.alias20k_db                -75.655 ->    -61.038  (+14.617)
+  dist_softclip.f04865.aliasfull_db               -23.929 ->    -24.091  (-0.161)
+  dist_softclip_d40.f01013.alias20k_db           -104.821 ->   -104.722  (+0.099)
+  dist_softclip_d40.f01013.aliasfull_db           -76.115 ->    -76.303  (-0.188)
+  dist_softclip_d40.f04865.alias20k_db            -88.547 ->    -85.883  (+2.664)
+  dist_softclip_d40.f04865.aliasfull_db           -31.855 ->    -32.030  (-0.175)
+  dist_tube.f01013.alias20k_db                    -99.713 ->    -98.148  (+1.565)
+  dist_tube.f01013.aliasfull_db                   -48.766 ->    -48.952  (-0.186)
+  dist_tube.f04865.alias20k_db                    -77.207 ->    -56.246  (+20.960)
+  dist_tube.f04865.aliasfull_db                   -22.706 ->    -22.862  (-0.156)
+  dist_tube_d40.f04865.aliasfull_db               -32.296 ->    -32.487  (-0.190)
+  dist_zerosq.f01013.alias20k_db                  -88.589 ->    -71.010  (+17.579)
+  dist_zerosq.f01013.aliasfull_db                 -47.820 ->    -47.957  (-0.138)
+  dist_zerosq.f04865.alias20k_db                  -77.355 ->    -55.538  (+21.817)
+  dist_zerosq.f04865.aliasfull_db                 -22.633 ->    -22.788  (-0.155)
+  dist_zerosq_d40.f01013.alias20k_db             -102.693 ->    -90.597  (+12.096)
+  dist_zerosq_d40.f01013.aliasfull_db             -65.198 ->    -65.359  (-0.161)
+  dist_zerosq_d40.f04865.alias20k_db              -83.539 ->    -70.899  (+12.640)
+  dist_zerosq_d40.f04865.aliasfull_db             -34.420 ->    -34.650  (-0.230)
+  filtre_diode_scie.n072.alias20k_db              -82.370 ->    -67.604  (+14.766)
+  filtre_diode_scie.n072.aliasfull_db             -82.370 ->    -67.604  (+14.766)
+  filtre_diode_scie.n084.alias20k_db              -79.722 ->    -60.100  (+19.623)
+  filtre_diode_scie.n084.aliasfull_db             -79.705 ->    -60.100  (+19.605)
+  filtre_diode_scie.n096.alias20k_db              -68.676 ->    -53.252  (+15.425)
+  filtre_diode_scie.n096.aliasfull_db             -68.644 ->    -53.251  (+15.393)
+  filtre_drive.n072.alias20k_db                   -89.834 ->    -88.743  (+1.091)
+  filtre_drive.n072.aliasfull_db                  -89.762 ->    -88.671  (+1.091)
+  filtre_drive.n084.alias20k_db                   -88.371 ->    -84.141  (+4.230)
+  filtre_drive.n084.aliasfull_db                  -72.168 ->    -73.521  (-1.353)
+  filtre_drive.n096.alias20k_db                   -87.297 ->    -76.235  (+11.062)
+  filtre_drive.n096.aliasfull_db                  -87.099 ->    -76.219  (+10.881)
+  filtre_drive.n096.crete_db                       -6.968 ->     -6.753  (+0.214)
+  filtre_ladder_scie.n072.alias20k_db             -83.731 ->    -76.388  (+7.343)
+  filtre_ladder_scie.n072.aliasfull_db            -83.731 ->    -76.388  (+7.343)
+  filtre_ladder_scie.n084.alias20k_db             -81.523 ->    -69.326  (+12.198)
+  filtre_ladder_scie.n084.aliasfull_db            -81.503 ->    -69.325  (+12.178)
+  filtre_ladder_scie.n096.alias20k_db             -71.330 ->    -62.322  (+9.009)
+  filtre_ladder_scie.n096.aliasfull_db            -71.291 ->    -62.320  (+8.971)
+  kit.m12.alias20k_db                            -143.535 ->   -143.457  (+0.078)
+  kit.m12.aliasfull_db                           -142.839 ->   -142.772  (+0.067)
+  kit.p07.aliasfull_db                            -45.380 ->    -43.665  (+1.714)
+  paliers_coupure.n060.justesse1_ct                 3.526 ->      3.797  (+0.271)
+  paliers_niveau.n060.alias20k_db                 -87.425 ->    -82.675  (+4.750)
+  paliers_niveau.n060.aliasfull_db                -87.424 ->    -82.672  (+4.752)
+  paliers_pan.n060.alias20k_db                    -89.067 ->    -87.537  (+1.530)
+  paliers_pan.n060.aliasfull_db                   -89.067 ->    -87.537  (+1.530)
+  paliers_pan.n060.justesse1_ct                    52.560 ->     52.993  (+0.433)
+  paliers_pan.n060.justesse2_ct                    50.401 ->     49.813  (-0.588)
+  paliers_pitch.n060.justesse1_ct                 -21.969 ->     71.044  (+93.013)
+  paliers_pitch.n060.justesse2_ct                  71.439 ->     80.616  (+9.177)
+  paliers_wtpos.n060.alias20k_db                  -73.629 ->    -72.882  (+0.747)
+  paliers_wtpos.n060.aliasfull_db                 -68.142 ->    -67.194  (+0.948)
+  preset.Pad_Formant.centroide_hz                 473.429 ->    473.373  (-0.056)
+  preset.Pluck.centroide_hz                       353.704 ->    353.340  (-0.364)
+  preset.Snare_Forge.centroide_hz                 799.469 ->    799.395  (-0.074)
+  rack_dist_scie.n072.alias20k_db                 -78.334 ->    -78.631  (-0.297)
+  rack_dist_scie.n072.aliasfull_db                -45.597 ->    -45.756  (-0.160)
+  rack_dist_scie.n084.alias20k_db                 -77.949 ->    -78.234  (-0.285)
+  rack_dist_scie.n084.aliasfull_db                -41.101 ->    -41.241  (-0.139)
+  rack_dist_scie.n096.alias20k_db                 -69.490 ->    -69.867  (-0.378)
+  rack_dist_scie.n096.aliasfull_db                -45.325 ->    -45.224  (+0.101)
+  rack_dist_scie_sans2x.n072.alias20k_db          -78.334 ->    -78.631  (-0.297)
+  rack_dist_scie_sans2x.n072.aliasfull_db         -45.597 ->    -45.756  (-0.160)
+  rack_dist_scie_sans2x.n084.alias20k_db          -77.949 ->    -78.234  (-0.285)
+  rack_dist_scie_sans2x.n084.aliasfull_db         -41.101 ->    -41.241  (-0.139)
+  rack_dist_scie_sans2x.n096.alias20k_db          -69.490 ->    -69.867  (-0.378)
+  rack_dist_scie_sans2x.n096.aliasfull_db         -45.325 ->    -45.224  (+0.101)
+  sample.m12.aliasfull_db                         -89.190 ->    -89.033  (+0.158)
+  sample.p00.alias20k_db                          -97.641 ->    -95.214  (+2.427)
+  sample.p00.aliasfull_db                         -97.640 ->    -95.213  (+2.427)
+  sample.p07.alias20k_db                          -92.885 ->    -92.829  (+0.056)
+  sample.p07.aliasfull_db                         -46.437 ->    -44.376  (+2.061)
+  sample.p12.alias20k_db                          -94.800 ->    -92.223  (+2.578)
+  sample.p12.aliasfull_db                         -51.444 ->    -47.309  (+4.136)
+  sample.p19.alias20k_db                          -90.482 ->    -90.405  (+0.076)
+  sample.p19.aliasfull_db                         -42.051 ->    -40.378  (+1.672)
+  sample.p24.alias20k_db                          -92.115 ->    -89.447  (+2.668)
+  sample.p24.aliasfull_db                         -48.951 ->    -44.401  (+4.551)
+  sample.p36.alias20k_db                          -89.873 ->    -87.081  (+2.791)
+  sample.p36.aliasfull_db                         -54.516 ->    -44.567  (+9.949)
+  sample441.p00.alias20k_db                       -92.009 ->    -91.204  (+0.806)
+  sample441.p00.aliasfull_db                      -87.580 ->    -68.792  (+18.788)
+  sample441.p12.alias20k_db                       -89.841 ->    -89.768  (+0.073)
+  sample441.p12.aliasfull_db                      -44.744 ->    -42.934  (+1.810)
+  sample441.p24.alias20k_db                       -89.338 ->    -89.220  (+0.119)
+  sample441.p24.aliasfull_db                      -40.155 ->    -38.770  (+1.385)
+  sample441_export.p00.alias20k_db                -92.009 ->    -91.204  (+0.806)
+  sample441_export.p00.aliasfull_db               -87.580 ->    -68.792  (+18.788)
+  sample441_export.p12.alias20k_db                -89.841 ->    -89.768  (+0.073)
+  sample441_export.p12.aliasfull_db               -44.744 ->    -42.934  (+1.810)
+  sample441_export.p24.alias20k_db                -89.338 ->    -89.220  (+0.119)
+  sample441_export.p24.aliasfull_db               -40.155 ->    -38.770  (+1.385)
+  sample_export.m12.aliasfull_db                  -89.190 ->    -89.033  (+0.158)
+  sample_export.p00.alias20k_db                   -97.641 ->    -95.214  (+2.427)
+  sample_export.p00.aliasfull_db                  -97.640 ->    -95.213  (+2.427)
+  sample_export.p07.alias20k_db                   -92.885 ->    -92.829  (+0.056)
+  sample_export.p07.aliasfull_db                  -46.437 ->    -44.376  (+2.061)
+  sample_export.p12.alias20k_db                   -94.800 ->    -92.223  (+2.578)
+  sample_export.p12.aliasfull_db                  -51.444 ->    -47.309  (+4.136)
+  sample_export.p19.alias20k_db                   -90.482 ->    -90.405  (+0.076)
+  sample_export.p19.aliasfull_db                  -42.051 ->    -40.378  (+1.672)
+  sample_export.p24.alias20k_db                   -92.115 ->    -89.447  (+2.668)
+  sample_export.p24.aliasfull_db                  -48.951 ->    -44.401  (+4.551)
+  sample_export.p36.alias20k_db                   -89.873 ->    -87.081  (+2.791)
+  sample_export.p36.aliasfull_db                  -54.516 ->    -44.567  (+9.949)
+  sampler.m12.aliasfull_db                        -89.190 ->    -89.033  (+0.157)
+  sampler.p00.alias20k_db                         -97.639 ->    -95.214  (+2.425)
+  sampler.p00.aliasfull_db                        -97.638 ->    -95.214  (+2.424)
+  sampler.p07.alias20k_db                         -92.885 ->    -92.829  (+0.056)
+  sampler.p07.aliasfull_db                        -46.437 ->    -44.376  (+2.061)
+  sampler.p24.alias20k_db                         -92.117 ->    -89.447  (+2.670)
+  sampler.p24.aliasfull_db                        -48.951 ->    -44.401  (+4.551)
+  sampler.p36.alias20k_db                         -89.873 ->    -87.081  (+2.792)
+  sampler.p36.aliasfull_db                        -54.516 ->    -44.567  (+9.949)
+  189 écart(s)
+test dsp::quality::mesure_qualite ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 77 filtered out; finished in 12.71s
+

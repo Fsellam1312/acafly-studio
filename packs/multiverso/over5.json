@@ -1,0 +1,100 @@
+{
+ "MV Kick Multiverso": {
+  "p": {
+   "env1.hold": 0.07,
+   "env1.decay": 0.06
+  },
+  "mods": {
+   "0": 0.14,
+   "2": 0.05
+  }
+ },
+ "MV Bounce Multiverso": {
+  "p": {
+   "env3.decay": 0.085
+  },
+  "mods": {
+   "0": 0.26
+  }
+ },
+ "MV Hat Multiverso": {
+  "p": {
+   "env1.decay": 0.12,
+   "filt1.type": 3.0,
+   "filt1.cutoff": 5000.0,
+   "env1.dcurve": -0.3
+  },
+  "hold": 150
+ },
+ "MV Hat Ouvert Multiverso": {
+  "p": {
+   "env1.decay": 0.2,
+   "filt1.type": 3.0,
+   "filt1.cutoff": 5000.0,
+   "env1.dcurve": -0.3
+  },
+  "hold": 250
+ },
+ "MV Perc Metal Multiverso": {
+  "p": {
+   "env1.decay": 0.085,
+   "A.warp1amt": 0.15,
+   "A.route": 2.0,
+   "noise.route": 3.0,
+   "filt.routing": 0.0,
+   "filt1.type": 1.0,
+   "filt1.cutoff": 4000.0,
+   "filt1.res": 0.0,
+   "filt2.on": 1.0,
+   "filt2.type": 3.0,
+   "filt2.cutoff": 650.0,
+   "filt2.res": 0.0,
+   "env1.dcurve": -0.4
+  },
+  "mods": {
+   "0": 0.5
+  },
+  "hold": 150
+ },
+ "MV Perc Bongo Multiverso": {
+  "p": {
+   "env1.decay": 0.1,
+   "A.wtpos": 0.75,
+   "A.route": 0.0,
+   "B.on": 1.0,
+   "B.semi": -6.0,
+   "B.fine": -45.0,
+   "B.wtpos": 0.0,
+   "B.level": 0.5,
+   "B.route": 0.0,
+   "B.rand": 0.0,
+   "filt1.type": 1.0,
+   "filt1.cutoff": 4500.0,
+   "filt1.res": 0.1,
+   "env1.dcurve": -0.3
+  },
+  "hold": 150
+ },
+ "MV Lead Glisse Multiverso": {
+  "p": {
+   "filt1.cutoff": 8000.0,
+   "A.uni": 1.0,
+   "A.detune": 0.05,
+   "A.width": 0.0,
+   "sub.level": 0.12,
+   "filt1.res": 0.25
+  },
+  "fx": {
+   "0": {
+    "drive": 0.5,
+    "mix": 0.8,
+    "out": -4.0
+   }
+  }
+ },
+ "MV Montee 2 mesures": {
+  "p": {
+   "env1.acurve": 0.5
+  }
+ }
+}

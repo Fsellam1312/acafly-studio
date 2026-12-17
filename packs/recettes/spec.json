@@ -1,0 +1,473 @@
+[
+ {
+  "name": "Recette Acid Phuture",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 36,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "Recette Acid Phuture",
+   "category": "Bass",
+   "p": {
+    "voice.poly": 1.0,
+    "voice.mono": 1.0,
+    "voice.legato": 1.0,
+    "voice.porta": 0.06,
+    "voice.portaMode": 1.0,
+    "voice.velAmp": 0.3,
+    "A.wtpos": 1.0,
+    "A.level": 1.0,
+    "A.rand": 0.0,
+    "filt1.type": 11.0,
+    "filt1.cutoff": 317.0,
+    "filt1.res": 0.95,
+    "filt1.kt": 0.2,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.02,
+    "env2.attack": 0.0,
+    "env2.decay": 0.45,
+    "env2.sustain": 0.0
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    null,
+    null,
+    null
+   ],
+   "mods": [
+    {
+     "src": {
+      "Env": 1
+     },
+     "dst": "filt1.cutoff",
+     "amt": 0.15,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    },
+    {
+     "src": "ModWheel",
+     "dst": "filt1.cutoff",
+     "amt": 0.2,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    },
+    {
+     "src": "Vel",
+     "dst": "filt1.cutoff",
+     "amt": 0.08,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    }
+   ],
+   "fx": [
+    {
+     "id": 1,
+     "kind": "Distortion",
+     "on": true,
+     "p": {
+      "mode": 1.0,
+      "drive": 0.39,
+      "bias": 0.0,
+      "fmode": 0.0,
+      "ftype": 0.0,
+      "ffreq": 2000.0,
+      "fq": 0.2,
+      "mix": 1.0,
+      "out": 0.0
+     }
+    },
+    {
+     "id": 2,
+     "kind": "Reverb",
+     "on": true,
+     "p": {
+      "type": 1.0,
+      "size": 0.5,
+      "decay": 1.2,
+      "predelay": 0.0,
+      "damp": 0.5,
+      "lowcut": 300.0,
+      "width": 1.0,
+      "mod": 0.2,
+      "mix": 0.1
+     }
+    }
+   ],
+   "lfo_draw": []
+  },
+  "hold_ms": 400,
+  "bpm": 125.0
+ },
+ {
+  "name": "Recette Rolling Reset",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 36,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "Recette Rolling Reset",
+   "category": "Bass",
+   "p": {
+    "voice.poly": 1.0,
+    "voice.mono": 1.0,
+    "voice.velAmp": 0.3,
+    "A.wtpos": 0.6666666666666666,
+    "A.level": 0.8,
+    "A.rand": 0.0,
+    "A.phase": 0.0,
+    "B.on": 1.0,
+    "B.wtpos": 0.6666666666666666,
+    "B.oct": 1.0,
+    "B.level": 0.2,
+    "B.rand": 0.0,
+    "B.phase": 0.0,
+    "noise.on": 1.0,
+    "noise.level": 0.7,
+    "filt1.type": 1.0,
+    "filt1.cutoff": 158.9,
+    "filt1.res": 0.1,
+    "env1.attack": 0.0,
+    "env1.decay": 1.05,
+    "env1.sustain": 0.7,
+    "env1.release": 0.15,
+    "env2.attack": 0.0,
+    "env2.decay": 0.17,
+    "env2.sustain": 0.0,
+    "env2.release": 10.0
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    null,
+    null,
+    null
+   ],
+   "mods": [
+    {
+     "src": {
+      "Env": 1
+     },
+     "dst": "filt1.cutoff",
+     "amt": 0.35,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    },
+    {
+     "src": "ModWheel",
+     "dst": "filt1.cutoff",
+     "amt": 0.55,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    }
+   ],
+   "fx": [
+    {
+     "id": 1,
+     "kind": "Delay",
+     "on": true,
+     "p": {
+      "mode": 0.0,
+      "sync": 11.0,
+      "timeL": 240.0,
+      "timeR": 242.0,
+      "feedback": 0.25,
+      "mix": 0.15
+     }
+    },
+    {
+     "id": 2,
+     "kind": "Reverb",
+     "on": true,
+     "p": {
+      "type": 1.0,
+      "size": 0.5,
+      "decay": 1.2,
+      "predelay": 0.0,
+      "damp": 0.5,
+      "lowcut": 300.0,
+      "width": 1.0,
+      "mod": 0.2,
+      "mix": 0.2
+     }
+    }
+   ],
+   "lfo_draw": []
+  },
+  "hold_ms": 400,
+  "bpm": 125.0
+ },
+ {
+  "name": "Recette Reese",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 36,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "Recette Reese",
+   "category": "Bass",
+   "p": {
+    "voice.poly": 1.0,
+    "voice.mono": 1.0,
+    "voice.legato": 1.0,
+    "voice.porta": 0.04,
+    "voice.portaMode": 1.0,
+    "voice.velAmp": 0.2,
+    "A.wtpos": 0.6666666666666666,
+    "A.fine": 55.0,
+    "A.uni": 2.0,
+    "A.detune": 0.5,
+    "A.width": 0.65,
+    "A.level": 0.35,
+    "A.rand": 0.0,
+    "A.phase": 0.0,
+    "B.on": 1.0,
+    "B.wtpos": 0.6666666666666666,
+    "B.fine": -55.0,
+    "B.uni": 2.0,
+    "B.detune": 0.5,
+    "B.width": 0.65,
+    "B.level": 0.35,
+    "B.rand": 0.0,
+    "B.phase": 0.0,
+    "sub.on": 1.0,
+    "sub.oct": 0.0,
+    "sub.level": 0.35,
+    "sub.route": 3.0,
+    "noise.on": 1.0,
+    "noise.level": 0.06,
+    "filt1.type": 1.0,
+    "filt1.cutoff": 4000.0,
+    "filt1.res": 0.15,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.08,
+    "env2.attack": 0.0,
+    "env2.decay": 0.15,
+    "env2.sustain": 0.0
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    null,
+    null,
+    null
+   ],
+   "mods": [
+    {
+     "src": {
+      "Env": 1
+     },
+     "dst": "filt1.cutoff",
+     "amt": 0.15,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    }
+   ],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 800,
+  "bpm": 125.0
+ },
+ {
+  "name": "Recette Minimoog",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 36,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "Recette Minimoog",
+   "category": "Bass",
+   "p": {
+    "voice.poly": 1.0,
+    "voice.mono": 1.0,
+    "voice.porta": 0.03,
+    "voice.portaMode": 0.0,
+    "voice.velAmp": 0.3,
+    "A.wtpos": 0.6666666666666666,
+    "A.oct": -1.0,
+    "A.level": 0.85,
+    "A.rand": 0.0,
+    "B.on": 1.0,
+    "B.wtpos": 1.0,
+    "B.fine": 10.0,
+    "B.level": 0.55,
+    "C.on": 1.0,
+    "C.wtpos": 1.0,
+    "C.fine": -10.0,
+    "C.level": 0.55,
+    "filt1.type": 9.0,
+    "filt1.cutoff": 120.0,
+    "filt1.res": 0.25,
+    "filt1.kt": 0.5,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 1.0,
+    "env2.attack": 0.0,
+    "env2.decay": 0.2,
+    "env2.sustain": 0.0
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    null,
+    null,
+    null
+   ],
+   "mods": [
+    {
+     "src": {
+      "Env": 1
+     },
+     "dst": "filt1.cutoff",
+     "amt": 0.6,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    }
+   ],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 500,
+  "bpm": 125.0
+ },
+ {
+  "name": "Recette Kick Analogique",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 33,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "Recette Kick Analogique",
+   "category": "Kick",
+   "p": {
+    "voice.poly": 1.0,
+    "voice.velAmp": 0.3,
+    "global.tune": 32.0,
+    "A.wtpos": 0.0,
+    "A.level": 0.95,
+    "A.rand": 0.0,
+    "A.phase": 0.25,
+    "A.route": 3.0,
+    "env1.attack": 0.0,
+    "env1.decay": 0.25,
+    "env1.sustain": 0.15,
+    "env1.release": 0.4,
+    "env2.attack": 0.0,
+    "env2.decay": 0.045,
+    "env2.sustain": 0.0,
+    "env2.dcurve": -0.4
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    null,
+    null,
+    null
+   ],
+   "mods": [
+    {
+     "src": {
+      "Env": 1
+     },
+     "dst": "A.coarse",
+     "amt": 0.25,
+     "bipolar": false,
+     "aux": null,
+     "curve": 0.0,
+     "bypass": false
+    }
+   ],
+   "fx": [
+    {
+     "id": 1,
+     "kind": "Distortion",
+     "on": true,
+     "p": {
+      "mode": 1.0,
+      "drive": 0.2,
+      "bias": 0.0,
+      "fmode": 0.0,
+      "ftype": 0.0,
+      "ffreq": 2000.0,
+      "fq": 0.2,
+      "mix": 0.6,
+      "out": 0.0
+     }
+    }
+   ],
+   "lfo_draw": []
+  },
+  "hold_ms": 150,
+  "bpm": 125.0
+ }
+]

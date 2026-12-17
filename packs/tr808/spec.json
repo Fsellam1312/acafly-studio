@@ -1,0 +1,1229 @@
+[
+ {
+  "name": "808 Kick Court Sourd",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Court Sourd",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -16.2
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD0025.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD0025.WAV"
+ },
+ {
+  "name": "808 Kick Rond",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Rond",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -27.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD2550.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1510.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD2550.WAV"
+ },
+ {
+  "name": "808 Kick Long Sourd",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Long Sourd",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -27.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD0075.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 2010.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD0075.WAV"
+ },
+ {
+  "name": "808 Kick Claquant Court",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Claquant Court",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -16.2
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD7525.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD7525.WAV"
+ },
+ {
+  "name": "808 Kick Claquant",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Claquant",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -27.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD7550.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1510.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD7550.WAV"
+ },
+ {
+  "name": "808 Kick Boom",
+  "category": "Kick",
+  "kind": "OneShot",
+  "note": 32,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Kick Boom",
+   "category": "Kick",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 32.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": 48.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD5010.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 3010.0,
+  "bpm": 125.0,
+  "wav": "src/bd8/BD5010.WAV"
+ },
+ {
+  "name": "808 Sub Long",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 32,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Sub Long",
+   "category": "Bass",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 32.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.06,
+    "A.fine": 48.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD0010.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 3010.0,
+  "bpm": 125.0
+ },
+ {
+  "name": "808 Sub Attaque",
+  "category": "Bass",
+  "kind": "Instrument",
+  "note": 31,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Sub Attaque",
+   "category": "Bass",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 31.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.06,
+    "A.fine": -27.9
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/bd8/BD5075.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 2010.0,
+  "bpm": 125.0
+ },
+ {
+  "name": "808 Snare Sourde",
+  "category": "Snare",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Snare Sourde",
+   "category": "Snare",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/sd8/SD0050.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/sd8/SD0050.WAV"
+ },
+ {
+  "name": "808 Snare",
+  "category": "Snare",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Snare",
+   "category": "Snare",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/sd8/SD5050.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/sd8/SD5050.WAV"
+ },
+ {
+  "name": "808 Snare Claquante",
+  "category": "Snare",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Snare Claquante",
+   "category": "Snare",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/sd8/SD7525.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/sd8/SD7525.WAV"
+ },
+ {
+  "name": "808 Clap",
+  "category": "Clap",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Clap",
+   "category": "Clap",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/cp8/CP.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 2010.0,
+  "bpm": 125.0,
+  "wav": "src/cp8/CP.WAV"
+ },
+ {
+  "name": "808 Rim",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Rim",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/rs8/RS.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/rs8/RS.WAV"
+ },
+ {
+  "name": "808 Cowbell",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Cowbell",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/cb8/CB.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1510.0,
+  "bpm": 125.0,
+  "wav": "src/cb8/CB.WAV"
+ },
+ {
+  "name": "808 Claves",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Claves",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/cl8/CL.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/cl8/CL.WAV"
+ },
+ {
+  "name": "808 Maracas",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Maracas",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/ma8/MA.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/ma8/MA.WAV"
+ },
+ {
+  "name": "808 Hat Fermé",
+  "category": "Hat",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Hat Fermé",
+   "category": "Hat",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/ch8/CH.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/ch8/CH.WAV"
+ },
+ {
+  "name": "808 Hat Ouvert Court",
+  "category": "Hat",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Hat Ouvert Court",
+   "category": "Hat",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/oh8/OH25.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 260.0,
+  "bpm": 125.0,
+  "wav": "src/oh8/OH25.WAV"
+ },
+ {
+  "name": "808 Hat Ouvert Long",
+  "category": "Hat",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Hat Ouvert Long",
+   "category": "Hat",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/oh8/OH75.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 760.0,
+  "bpm": 125.0,
+  "wav": "src/oh8/OH75.WAV"
+ },
+ {
+  "name": "808 Cymbale",
+  "category": "Hat",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Cymbale",
+   "category": "Hat",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/cy8/CY5050.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 2510.0,
+  "bpm": 125.0,
+  "wav": "src/cy8/CY5050.WAV"
+ },
+ {
+  "name": "808 Cymbale Longue",
+  "category": "Hat",
+  "kind": "OneShot",
+  "note": 60,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Cymbale Longue",
+   "category": "Hat",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 60.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/cy8/CY7510.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 4010.0,
+  "bpm": 125.0,
+  "wav": "src/cy8/CY7510.WAV"
+ },
+ {
+  "name": "808 Tom Grave",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 41,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Tom Grave",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 41.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -23.3
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/lt8/LT50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1010.0,
+  "bpm": 125.0,
+  "wav": "src/lt8/LT50.WAV"
+ },
+ {
+  "name": "808 Tom Medium",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 49,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Tom Medium",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 49.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": 46.5
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/mt8/MT50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1010.0,
+  "bpm": 125.0,
+  "wav": "src/mt8/MT50.WAV"
+ },
+ {
+  "name": "808 Tom Aigu",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 54,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Tom Aigu",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 54.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -22.4
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/ht8/HT50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 1010.0,
+  "bpm": 125.0,
+  "wav": "src/ht8/HT50.WAV"
+ },
+ {
+  "name": "808 Conga Grave",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 55,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Conga Grave",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 55.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -36.7
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/lc8/LC50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/lc8/LC50.WAV"
+ },
+ {
+  "name": "808 Conga Medium",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 61,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Conga Medium",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 61.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": -23.3
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/mc8/MC50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/mc8/MC50.WAV"
+ },
+ {
+  "name": "808 Conga Aigu",
+  "category": "Perc",
+  "kind": "OneShot",
+  "note": 68,
+  "preset": {
+   "format": "acafly-forge",
+   "version": 1,
+   "name": "808 Conga Aigu",
+   "category": "Perc",
+   "p": {
+    "A.type": 1.0,
+    "A.level": 1.0,
+    "A.route": 3.0,
+    "A.sroot": 68.0,
+    "filt1.on": 0.0,
+    "env1.attack": 0.0,
+    "env1.decay": 1.0,
+    "env1.sustain": 1.0,
+    "env1.release": 0.005,
+    "A.fine": 11.8
+   },
+   "tables": [
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    },
+    {
+     "Builtin": "Basic Shapes"
+    }
+   ],
+   "samples": [
+    "src/hc8/HC50.WAV",
+    null,
+    null
+   ],
+   "mods": [],
+   "fx": [],
+   "lfo_draw": []
+  },
+  "hold_ms": 510.0,
+  "bpm": 125.0,
+  "wav": "src/hc8/HC50.WAV"
+ }
+]

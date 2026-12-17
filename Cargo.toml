@@ -1,0 +1,42 @@
+[package]
+name = "acafly-studio"
+version = "0.1.0"
+edition = "2021"
+description = "acaFly Studio — synthé Forge + séquenceur Grid"
+
+[lib]
+name = "acafly_studio"
+path = "src/lib.rs"
+
+[[bin]]
+name = "acafly-studio"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+egui_extras = "0.31"
+cpal = "0.15"
+hound = "3.5"
+rustfft = "6"
+midir = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+crossbeam-channel = "0.5"
+rfd = "0.15"
+dirs = "5"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"

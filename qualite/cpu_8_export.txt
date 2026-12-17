@@ -1,0 +1,19 @@
+Profil : Profil { cb: 1, taps: 64, filt_x4: true, dist_x8: true }
+  Scie uni 16 + FM par B            0.6x    8.0  ~5 voix
+  Scie uni 16 + FM (sans ×2)        0.9x    8.0  ~6 voix
+  Scie unisson 16                   0.9x    8.0  ~7 voix
+  Supersaw Forge                    1.0x    8.0  ~7 voix
+  Pad Formant                       1.8x    8.0  ~14 voix
+  Scie + Ladder LP 24               2.0x    8.0  ~16 voix
+  Pluck                             2.0x    8.0  ~16 voix
+  Oscillateur Sample (+7)           2.1x    8.0  ~16 voix
+  Kick Forge                        2.2x    8.0  ~17 voix
+  Sampler 16 voix (export)          2.3x   16.0  ~37 voix
+  Sampler 16 voix (live)            2.4x   16.0  ~37 voix
+  Scie + Ladder LP 24 (sans ×2)      2.6x    8.0  ~20 voix
+  Snare Forge                       2.7x    8.0  ~21 voix
+  Hat Forge                         3.8x    8.0  ~30 voix
+  Reese Forge                       6.4x    1.0  ~6 voix  (voix qui s'éteignent / mono : estimation peu fiable)
+  Distortion Fold                  22.8x    1.0  ~22 voix  (voix qui s'éteignent / mono : estimation peu fiable)
+  Distortion Tube                  24.0x    1.0  ~24 voix  (voix qui s'éteignent / mono : estimation peu fiable)
+  Distortion Bitcrush (ancien ×2)    256.0x    1.0  ~256 voix  (voix qui s'éteignent / mono : estimation peu fiable)

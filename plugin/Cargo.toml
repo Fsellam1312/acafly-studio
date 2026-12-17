@@ -1,0 +1,29 @@
+[package]
+name = "acafly-forge"
+version = "0.1.0"
+edition = "2021"
+description = "acaFly Forge — le synthé d'acaFly Studio en plugin CLAP / VST3"
+
+# projet autonome (pas de workspace commun avec l'appli)
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+acafly-studio = { path = ".." }
+# nih-plug épinglé (commit du 3 sept. 2026)
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683" }
+nih_plug_egui = { git = "https://github.com/robbert-vdh/nih-plug", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683" }
+crossbeam-channel = "0.5"
+serde_json = "1"
+atomic_float = "0.1"
+
+[dev-dependencies]
+clap-sys = { git = "https://github.com/micahrj/clap-sys.git", rev = "25d7f53fdb6363ad63fbd80049cb7a42a97ac156" }
+libloading = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

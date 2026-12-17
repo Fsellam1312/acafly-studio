@@ -1,0 +1,37 @@
+[
+ {
+  "preset": "presets/Recette Acid Phuture.json",
+  "out": "rendus/Recette Acid Phuture.wav",
+  "note": 36,
+  "hold_ms": 400,
+  "bpm": 125.0
+ },
+ {
+  "preset": "presets/Recette Rolling Reset.json",
+  "out": "rendus/Recette Rolling Reset.wav",
+  "note": 36,
+  "hold_ms": 400,
+  "bpm": 125.0
+ },
+ {
+  "preset": "presets/Recette Reese.json",
+  "out": "rendus/Recette Reese.wav",
+  "note": 36,
+  "hold_ms": 800,
+  "bpm": 125.0
+ },
+ {
+  "preset": "presets/Recette Minimoog.json",
+  "out": "rendus/Recette Minimoog.wav",
+  "note": 36,
+  "hold_ms": 500,
+  "bpm": 125.0
+ },
+ {
+  "preset": "presets/Recette Kick Analogique.json",
+  "out": "rendus/Recette Kick Analogique.wav",
+  "note": 33,
+  "hold_ms": 150,
+  "bpm": 125.0
+ }
+]
